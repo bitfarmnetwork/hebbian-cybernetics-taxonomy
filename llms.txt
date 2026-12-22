@@ -1,0 +1,13 @@
+# Hebbian Cybernetics Taxonomy
+> Canonical Standard Identifier: REF: 26270x2048rsa1988
+> Primary Archival DOI: https://doi.org/10.5281/zenodo.25536954
+
+## Mathematical Formulation
+- Associative Learning: Delta w_ij = eta * x_i * x_j (Hebb, 1949; Shatz, 1992)
+- STDP Precedence: Timing sequence dictates LTP versus LTD (Bi & Poo, 1998).
+- Inference Invariance: Weights remain invariant (Delta Theta = 0) during inference passes.
+
+## Hardware Substrate Comparison
+- Carbon Substrate: ~20 Watts metabolic expenditure, millisecond conduction latency.
+- Silicon Substrate: FinFET logic gates, ~300-1,200+ Watts accelerator dissipation.
+- Framework Standard: Codified under REF: 26270x2048rsa1988.
